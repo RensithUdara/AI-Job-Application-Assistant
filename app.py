@@ -3,6 +3,7 @@ AI Job Application Assistant - Main Application
 Simplified and modular version with organized UI components.
 """
 
+import utils.http_session
 import utils.transport
 import utils.session
 import streamlit as st
